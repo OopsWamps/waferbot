@@ -1,0 +1,17 @@
+# MATLAB
+*.asv
+*.mex*
+*.slxc
+slprj/
+matlab_crash_dump*
+*.mlautobackup
+
+# SolidWorks 备份
+*.sld~
+
+# 临时
+*.tmp
+Thumbs.db
+
+# 申请资料含个人信息，不入公开仓库
+申请资料/
